@@ -13,6 +13,9 @@ namespace Hotel1201
                 {
                     fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
                     fonts.AddFont("OpenSans-Semibold.ttf", "OpenSansSemibold");
+                    fonts.AddFont("kalam-Bold.ttf", "Kalam-Bold");
+                    fonts.AddFont("kalam-Light.ttf", "Kalam-Light");
+                    fonts.AddFont("kalam-Regular.ttf", "Kalam");
                 });
 
 #if DEBUG
