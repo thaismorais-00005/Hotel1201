@@ -1,0 +1,13 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Hotel1201.Views.Sobre"
+             Title="Sobre">
+
+    <VerticalStackLayout Padding="20">
+
+        <Label Text="Desenvolvedor: Thais Martins de morais 
+                    Ano 2026"/>
+
+    </VerticalStackLayout>
+
+</ContentPage>
