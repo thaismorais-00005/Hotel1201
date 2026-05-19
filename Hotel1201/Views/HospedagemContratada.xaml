@@ -2,11 +2,61 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="Hotel1201.Views.HospedagemContratada"
-             Title="HospedagemContratada">
-    <VerticalStackLayout>
-        <Label 
-            Text="Welcome to .NET MAUI!"
-            VerticalOptions="Center" 
-            HorizontalOptions="Center" />
+             Title="HospedagemContratada"
+             NavigationPage.HasNavigationBar="False"
+             BackgroundColor="{StaticResource Gray400}">
+
+    <VerticalStackLayout VerticalOptions="Center"
+                         Padding="10">
+        
+
+        <Label Text="Suíte Super Luxo"
+               TextColor="{StaticResource Black}"
+               FontFamily="Kalam"
+               FontSize="50"
+               HorizontalTextAlignment="Center"/>
+
+        <Border Margin="10">
+            
+            <HorizontalStackLayout>
+                <Label Text="Adultos:  "/>
+                <Label Text="2" 
+                       TextColor="{StaticResource Black}"/>
+            
+                <Label Text=" Crianças: "/>
+                <Label Text="2" 
+                       TextColor="{StaticResource Black}"/>
+                
+            </HorizontalStackLayout>
+        </Border>
+
+        <Border Margin="10">
+            <Grid ColumnDefinitions="*, *, *"
+                  RowDefinitions="Auto, Auto">
+
+                <Label Grid.Row="0" Grid.Column="0" Text="Check-in:"/>
+                <Label Grid.Row="0" Grid.Column="1" Text="Checkout:"/>
+                <Label Grid.Row="0" Grid.Column="2" Text="Estadia:"/>
+
+                <Label Grid.Row="1" Grid.Column="0" Text="18/05/2026"/>
+                <Label Grid.Row="1" Grid.Column="1" Text="19/05/2026"/>
+                <Label Grid.Row="1" Grid.Column="2" Text="3"/>
+            </Grid>                    
+        </Border>
+
+        <Border Margin="10">
+            
+            <HorizontalStackLayout>
+                <Label Text="Valor total:"/>
+                <Label Text="750,00"/>  
+            </HorizontalStackLayout>
+            
+        </Border>
+
+        <Button Text="Voltar"  
+                HorizontalOptions="Center"
+                Clicked="Button_Clicked"/>
+
+
     </VerticalStackLayout>
 </ContentPage>

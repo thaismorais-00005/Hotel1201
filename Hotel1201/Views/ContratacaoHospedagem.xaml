@@ -3,7 +3,7 @@
              x:Class="Hotel1201.Views.ContratacaoHospedagem"
              Title="ContratacaoHospedagem"
              NavigationPage.HasNavigationBar="False"
-             BackgroundColor="{StaticResource SecondaryDarkText}">
+             BackgroundColor="{StaticResource Gray400}">
 
     <ScrollView>
 
@@ -11,9 +11,10 @@
                              Padding="10"
                              Spacing="20">
 
-            <!-- Menu -->
+           
             <Label Text="Sobre"
                    TextColor="Black"
+                   FontFamily="Kalam"
                    FontSize="24"
                    HorizontalOptions="Center">
                 <Label.GestureRecognizers>
@@ -21,8 +22,9 @@
                 </Label.GestureRecognizers>
             </Label>
 
-            <!-- Título -->
+            
             <Label Text="Cálculo da diária"
+                   FontFamily="Kalam"
                    FontSize="30"
                    TextColor="Black"/>
 
@@ -68,7 +70,8 @@
                     <Label Text="Escolha a sua Suíte"/>
 
                     <Picker x:Name="pck_quarto"
-                            Title="Selecione sua acomodação"/>
+                            Title="Selecione sua acomodação"
+                            ItemDisplayBinding="{Binding Descricao}"/>
 
                 </VerticalStackLayout>
 
@@ -83,6 +86,7 @@
                     <HorizontalStackLayout>
                         <Label Text="Check-in:"/>
                         <DatePicker x:Name="dtpck_checkin"
+                                    DateSelected="dtpck_checkin_DateSelected"
                                     Format="dd/MM/yyyy"/>
                     </HorizontalStackLayout>
 
@@ -96,7 +100,7 @@
 
             </Border>
 
-            <Button Text="Avançar"/>
+            <Button Text="Avançar" Clicked="Button_Clicked"/>
 
         </VerticalStackLayout>
 
